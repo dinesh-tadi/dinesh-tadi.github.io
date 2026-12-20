@@ -173,11 +173,11 @@ code {
 }
 
 .avatar {
-  width: 72px;
-  height: 89px;
-  border-radius: 10px;
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
   object-fit: cover;
-  object-position: center 20%;
+  object-position: center 15%;
   border: 1px solid var(--border);
   flex-shrink: 0;
 }
