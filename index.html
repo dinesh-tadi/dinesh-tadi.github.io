@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dinesh Tadi — Full-Stack Software Engineer</title>
+  <meta name="description" content="Dinesh Tadi — Full-Stack Software Engineer. Backend systems, cross-platform mobile, cloud infrastructure, and applied ML.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    (function () {
+      const saved = localStorage.getItem('theme');
+      const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+      const theme = saved || (prefersDark ? 'dark' : 'light');
+      document.documentElement.setAttribute('data-theme', theme);
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="brand">dinesh tadi</a>
+      <nav class="nav" aria-label="Primary">
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#stack">Stack</a>
+        <a href="#contact">Contact</a>
+        <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Toggle color theme" title="Toggle theme">
+          <span class="theme-icon" aria-hidden="true">◐</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    <section class="intro">
+      <p class="eyebrow">Full-Stack Software Engineer</p>
+      <h1>Tadi Dinesh Kumar Reddy</h1>
+      <p class="lead">
+        B.Tech in Computer Science &amp; Engineering from IIT Indore. I design and ship reliable
+        backend services, cross-platform mobile applications, automated CI/CD pipelines, and
+        resilient server infrastructure.
+      </p>
+      <div class="intro-links">
+        <a href="https://github.com/dinesh-tadi" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        <a href="https://www.linkedin.com/in/dineshtadi/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+        <a href="mailto:dineshkumar.tadi@gmail.com">dineshkumar.tadi@gmail.com</a>
+        <button type="button" id="copy-email" class="copy-btn" data-email="dineshkumar.tadi@gmail.com">Copy email</button>
+      </div>
+    </section>
+
+    <section id="experience" class="section">
+      <h2 class="section-title">Experience</h2>
+      <div class="timeline">
+        <article class="entry">
+          <div class="entry-meta">
+            <span class="entry-date">May 2025 – Present</span>
+          </div>
+          <div class="entry-body">
+            <h3>Full-Stack Software Engineer</h3>
+            <p class="entry-org">Production SaaS &amp; Mobile Systems · Remote</p>
+            <p>
+              Architecting and maintaining distributed web, iOS/Android, and backend services across
+              Go, Python, and Vue 3—focusing on multi-tenant security, real-time synchronization,
+              high-volume data processing, accessibility compliance, and automated release pipelines.
+            </p>
+          </div>
+        </article>
+
+        <article class="entry">
+          <div class="entry-meta">
+            <span class="entry-date">Jun 2024 – Mar 2025</span>
+          </div>
+          <div class="entry-body">
+            <h3>Quantitative Analyst</h3>
+            <p class="entry-org">Dolat Capital · Mumbai</p>
+            <p>
+              Built automated futures-trading modeling pipelines, cutting data processing and
+              modeling time by 50%, accelerating parameter calibration 10x, and reducing portfolio
+              optimization time by 83%.
+            </p>
+          </div>
+        </article>
+
+        <article class="entry">
+          <div class="entry-meta">
+            <span class="entry-date">May 2023 – Jul 2023</span>
+          </div>
+          <div class="entry-body">
+            <h3>Software Developer Intern</h3>
+            <p class="entry-org">Samsung R&amp;D Institute · Remote</p>
+            <p>
+              Developed an anti-tracking machine learning classifier for Samsung Browser using
+              semi-supervised Iterative K-means labeling on OpenWPM web crawls and SMOTE balancing.
+            </p>
+          </div>
+        </article>
+
+        <article class="entry">
+          <div class="entry-meta">
+            <span class="entry-date">May 2022 – Jul 2022</span>
+          </div>
+          <div class="entry-body">
+            <h3>Research Intern</h3>
+            <p class="entry-org">IIT Hyderabad · Remote</p>
+            <p>
+              Engineered Domain Adaptive-DETR in PyTorch and fine-tuned Vision Transformers on the
+              CFC dataset, improving cross-domain foggy object detection mAP by 7%.
+            </p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <h2 class="section-title">Selected Projects</h2>
+      <div class="projects-list">
+        <article class="project">
+          <div class="project-head">
+            <h3>Raspberry Pi Home Server, Automation Bot &amp; Android Companion</h3>
+            <span class="project-date">2025 – 2026</span>
+          </div>
+          <p>
+            Containerized Raspberry Pi 5 server stack behind a reverse proxy and FastAPI JWT/OAuth
+            RBAC gateway over Tailscale VPN. Includes <code>@reboot</code> SQLite integrity checks
+            with automatic backup recovery, scheduled atomic snapshots, Python/Gemini security &amp;
+            OSINT automation services with Telegram alerting, and a native Kotlin / Jetpack Compose
+            Android companion with LAN/VPN failover and GitHub Actions OTA APK releases.
+          </p>
+          <p class="tags">Docker · FastAPI · Python · Kotlin · Jetpack Compose · Tailscale · GitHub Actions</p>
+        </article>
+
+        <article class="project">
+          <div class="project-head">
+            <h3>Face Anti-Spoofing (D4-FAS)</h3>
+            <span class="project-date">2023</span>
+          </div>
+          <p>
+            B.Tech thesis project: designed Deep Depth-supervised DenseNet-DeiT, a PyTorch Vision
+            Transformer architecture for biometric spoof detection evaluated on the OULU-NPU dataset.
+          </p>
+          <p class="tags">PyTorch · Vision Transformers · DenseNet · Computer Vision</p>
+        </article>
+
+        <article class="project">
+          <div class="project-head">
+            <h3>Cold Mailing AI Bot</h3>
+            <span class="project-date">2025</span>
+          </div>
+          <p>
+            Automated outreach tool using Groq-hosted Llama models to draft and dispatch
+            role-tailored cold emails from structured experience profiles.
+          </p>
+          <p class="tags">Python · Groq API · Llama</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="stack" class="section">
+      <h2 class="section-title">Technical Stack &amp; Education</h2>
+      <dl class="spec-list">
+        <div class="spec-row">
+          <dt>Languages</dt>
+          <dd>Python, Go, Kotlin, SQL, C/C++, Java, JavaScript, TypeScript</dd>
+        </div>
+        <div class="spec-row">
+          <dt>Frameworks</dt>
+          <dd>Vue 3, FastAPI, Jetpack Compose, PyTorch, Flask, Docker, Kubernetes</dd>
+        </div>
+        <div class="spec-row">
+          <dt>Data &amp; Cloud</dt>
+          <dd>PostgreSQL, MySQL, Redis, Elasticsearch, Firebase, WebSockets, AWS (S3, EC2, Secrets Manager)</dd>
+        </div>
+        <div class="spec-row">
+          <dt>Practices</dt>
+          <dd>System Architecture, Root-Cause Analysis, Playwright E2E, GitHub Actions CI/CD, WCAG 2.2, AppSec</dd>
+        </div>
+        <div class="spec-row">
+          <dt>Education</dt>
+          <dd>B.Tech in Computer Science &amp; Engineering, IIT Indore (2020–2024) · CPI 8.7/10.0</dd>
+        </div>
+      </dl>
+    </section>
+
+    <section id="contact" class="section">
+      <h2 class="section-title">Contact</h2>
+      <p class="contact-copy">
+        Open to software engineering roles and interesting systems problems. Best reached via email
+        at <a href="mailto:dineshkumar.tadi@gmail.com">dineshkumar.tadi@gmail.com</a> or on
+        <a href="https://www.linkedin.com/in/dineshtadi/" target="_blank" rel="noopener noreferrer">LinkedIn</a>.
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>Tadi Dinesh Kumar Reddy</span>
+      <span>© 2026</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
