@@ -1,0 +1,25 @@
+# Tadi Dinesh Kumar Reddy (Dinesh Tadi)
+
+> Full-Stack Software Engineer · B.Tech CSE, IIT Indore (2020–2024)
+
+- Website: https://dinesh-tadi.github.io/
+- GitHub: https://github.com/dinesh-tadi
+- LinkedIn: https://www.linkedin.com/in/dineshtadi/
+- Email: dineshkumar.tadi@gmail.com
+
+## Experience
+- **Full-Stack Software Engineer**, Securly Software (Pune, May 2025 – Present): Distributed web, iOS/Android, and backend services across Go, PHP, Python, and Vue 3; multi-tenant security, real-time synchronization, high-volume data processing, accessibility compliance, and automated CI/CD pipelines.
+- **Quantitative Analyst**, Dolat Capital (Mumbai, Jun 2024 – Mar 2025): Automated futures-trading modeling pipelines (-50% modeling time, 10x calibration, -83% portfolio optimization time).
+- **Software Developer Intern**, Samsung R&D Institute (Bengaluru, May 2023 – Jul 2023): Anti-tracking ML classifier for Samsung Browser using Iterative K-means on OpenWPM crawls and SMOTE balancing.
+- **Research Intern**, IIT Hyderabad (Remote, May 2022 – Jul 2022): Domain Adaptive-DETR in PyTorch (+7% mAP on foggy object detection).
+
+## Selected Projects
+- **Raspberry Pi Home Server, Automation Bot & Android Companion (2025–2026):** Containerized Raspberry Pi 4 stack behind a reverse proxy and FastAPI JWT/OAuth RBAC gateway over Tailscale VPN, `@reboot` SQLite integrity checks with automatic backup recovery, Python security & automation services with Telegram alerting, and a native Kotlin / Jetpack Compose Android app with LAN/VPN failover and GitHub Actions OTA APK releases.
+- **Face Anti-Spoofing (D4-FAS, 2023):** PyTorch Vision Transformer architecture (Deep Depth-supervised DenseNet-DeiT) evaluated on OULU-NPU.
+- **Cold Mailing AI Bot (2025):** Automated outreach tool using Groq-hosted Llama models.
+
+## Technical Stack
+- **Languages:** Python, Go, Kotlin, SQL, C/C++, Java, PHP
+- **Frameworks:** Vue 3, FastAPI, Flutter, Jetpack Compose, PyTorch, Flask, Docker, Kubernetes
+- **Data & Cloud:** PostgreSQL, MySQL, Redis, Elasticsearch, Firebase, WebSockets, AWS (S3, EC2, Secrets Manager)
+- **Practices:** System Architecture, Root-Cause Analysis, Playwright E2E, GitHub Actions CI/CD, WCAG 2.2, AppSec
