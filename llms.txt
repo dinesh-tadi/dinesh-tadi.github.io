@@ -20,6 +20,6 @@
 
 ## Technical Stack
 - **Languages:** Python, Go, Kotlin, SQL, C/C++, Java, PHP
-- **Frameworks:** Vue 3, FastAPI, Flutter, Jetpack Compose, PyTorch, Flask, Docker, Kubernetes
+- **Frameworks:** Vue 3, Flutter, Jetpack Compose, PyTorch, Flask, FastAPI, Docker, Kubernetes
 - **Data & Cloud:** PostgreSQL, MySQL, Redis, Elasticsearch, Firebase, WebSockets, AWS (S3, EC2, Secrets Manager)
 - **Practices:** System Architecture, Root-Cause Analysis, Playwright E2E, GitHub Actions CI/CD, WCAG 2.2, AppSec
